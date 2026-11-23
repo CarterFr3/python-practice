@@ -43,9 +43,13 @@ def add_to_cart(item, cart, price):
 today_specials = specials()
 show_menu(menu, prices, today_specials)
 
-user_input = input("What would you like? ")
-cart = user_input
-print(f"You picked {cart}, that will be ${prices[menu.index(cart)]}")
+while True:
+    choice = input("What would you like? ")
+    if find_menu(choice, menu):
+        print(f"You picked {choice}, that will be ${prices[menu.index(choice)]}")
+        break
+    else:
+        print("Item is not on the menu")
 
 
 
