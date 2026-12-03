@@ -18,6 +18,6 @@ Small Python programs I write myself while learning. I work through lessons on M
 | `compressString.py` | Takes a string and returns the letter + how many in a row was seem | Writing it myself from a blank file, asked ai how to handle empty strings  |
 
 ##  Next up
-- Keep asking until the user picks a valid menu item, and make the menu check ignore capitalization
-- Dictionaries, to replace the if/elif chains.
-- An expense tracker as a final project, with no AI help
+- Blackjack game with no bets/balance
+
+
