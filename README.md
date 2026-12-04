@@ -16,6 +16,7 @@ Small Python programs I write myself while learning. I work through lessons on M
 | `food_order_rewrite.py` | The same idea with American and Italian menus | Rewritten from memory, peeked once at the food-type input; AI pointed me to bugs as hints |
 | `cafe_order_system.py` | Cafe ordering program with a daily special and a menu with prices... (in progress) | Writing it myself from a blank file, planning in comments first... |
 | `compressString.py` | Takes a string and returns the letter + how many in a row was seem | Writing it myself from a blank file, asked ai how to handle empty strings  |
+| `password.py` | Takes the input of a user for a valid password. IF it does not meet reqs, it'll keeps asking | Wrote myself from a blank file. Asked AI agent on best method to display if it containts (any(....)) |
 
 ##  Next up
 - Blackjack game with no bets/balance
