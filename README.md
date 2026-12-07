@@ -20,5 +20,6 @@ Small Python programs I write myself while learning. I work through lessons on M
 
 ##  Next up
 - Blackjack game with no bets/balance
+- Automated tool that reads a csv and prints a summary 
 
 
